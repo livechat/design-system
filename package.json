@@ -57,9 +57,9 @@
     "npm-run-all": "^4.1.5",
     "picomatch": "4.0.4",
     "prettier": "3.0.1",
-    "rimraf": "^5.0.1",
-    "stylelint": "^15.10.2",
-    "stylelint-config-concentric-order": "^5.1.0",
+    "rimraf": "^6.1.4",
+    "stylelint": "^15.11.0",
+    "stylelint-config-concentric-order": "^5.2.0",
     "stylelint-config-sass-guidelines": "^10.0.0",
     "stylelint-config-standard": "^34.0.0"
   },
@@ -89,6 +89,28 @@
     "nx": {
       "undici": "^7.29.1"
     },
-    "@typescript-eslint/typescript-estree@8": "^8.48.0"
+    "@typescript-eslint/typescript-estree@8": "^8.48.0",
+    "minimatch@9": "11.0.10",
+    "minimatch@10": "11.0.10",
+    "minimatch@11": "11.0.10",
+    "tar@7": "8.1.0",
+    "zod": "^4.6.6",
+    "zod-validation-error": "^5.0.0",
+    "css-what": "^8.1.0",
+    "css-select": "^7.0.0",
+    "@svgr/cli": {
+      "glob": "15.0.0"
+    },
+    "flat-cache": {
+      "rimraf": "^6.1.4"
+    },
+    "glob@13": "15.0.0",
+    "glob@14": "14.0.7",
+    "node-gyp": {
+      "tar": "8.1.0"
+    },
+    "npm-packlist": {
+      "glob": "15.0.0"
+    }
   }
 }
