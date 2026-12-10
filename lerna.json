@@ -2,6 +2,6 @@
   "packages": [
     "packages/*"
   ],
-  "version": "2.41.4",
+  "version": "2.41.5",
   "$schema": "node_modules/lerna/schemas/lerna-schema.json"
 }
