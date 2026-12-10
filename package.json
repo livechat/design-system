@@ -59,7 +59,7 @@
     "prettier": "3.0.1",
     "rimraf": "^6.1.4",
     "stylelint": "^15.11.0",
-    "stylelint-config-concentric-order": "^5.5.0",
+    "stylelint-config-concentric-order": "^5.2.0",
     "stylelint-config-sass-guidelines": "^10.0.0",
     "stylelint-config-standard": "^34.0.0"
   },
